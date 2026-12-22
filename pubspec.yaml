@@ -1,0 +1,13 @@
+name: retain_refresh
+description: Keep the last successful Flutter result on screen while refreshing or recovering from errors.
+version: 0.1.0
+repository: https://github.com/kalai7788/retain_refresh
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.19.0'
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
